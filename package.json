@@ -1,0 +1,37 @@
+{
+  "name": "solana-agent-kit-vybes",
+  "version": "0.1.0",
+  "description": "Vybes.fun tools for Solana Agent Kit — launch tokens, generate logos, create predictions",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "bs58": "^5.0.0"
+  },
+  "peerDependencies": {
+    "solana-agent-kit": "^2.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "solana-agent-kit",
+    "solana",
+    "vybes",
+    "token-launch",
+    "prediction-market",
+    "defi"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AICre8dev/solana-agent-kit-vybes"
+  }
+}
