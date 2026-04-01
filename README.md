@@ -1,6 +1,6 @@
 # solana-agent-kit-vybes
 
-Vybes.fun tools for [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) — launch tokens, generate logos, create predictions.
+Vybes.fun tools for [Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit) — launch tokens, generate logos, create predictions. Free to launch, earn 0.25% referral fee on every trade.
 
 ## Quick Start
 
